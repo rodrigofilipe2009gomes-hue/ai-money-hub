@@ -1,0 +1,14 @@
+{
+  "name": "ai-money-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "stripe": "^14.0.0",
+    "openai": "^4.0.0"
+  }
+}
